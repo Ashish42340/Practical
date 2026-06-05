@@ -1,1 +1,1 @@
-# Pracrical
+# Practical
